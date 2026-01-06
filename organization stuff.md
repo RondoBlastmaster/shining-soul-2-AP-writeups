@@ -1,0 +1,4 @@
+- convert all the tables into md
+- note the ranges in the ROM for enemy spawns (per level), drop tables (per level), where the enemy stat data is stored (note: multiple entries for advance mode)
+- break down how item data is stored and complete the tables for affixes and elements (shrine might have this), similarly break down the bytes in the header for enemy spawns and drops and other stuff it makes sense to.
+- make a quick ref sheet for addresses I keep coming back to (player stats, inventory, quest flags, stage flags, etc)

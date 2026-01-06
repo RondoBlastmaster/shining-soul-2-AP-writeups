@@ -1,0 +1,1 @@
+This is my Obsidian vault for all my notes on the Shining Soul 2 Archipelago implementation
